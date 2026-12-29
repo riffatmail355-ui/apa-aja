@@ -1,0 +1,18 @@
+{
+  "name": "Rantau Huluan Barat",
+  "short_name": "Huluan Barat",
+  "description": "Game RPG Simulasi Kehidupan 2D Pixel Art di Kota Huluan Barat",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#141a16",
+  "theme_color": "#1e2420",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
