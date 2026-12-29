@@ -9,10 +9,10 @@
   "theme_color": "#1e2420",
   "icons": [
     {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "launchericon-512x512.png",
+      "sizes": "512×512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
